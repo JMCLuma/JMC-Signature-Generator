@@ -123,10 +123,9 @@ function updateSignature() {
     if (name) textContent.push(`<span style="font-size:13px;font-weight:bold;color:#222;margin:0;padding:0;line-height:1.2;font-family:'Gotham Book',Georgia,serif;">${name}</span>`);
     if (position) textContent.push(`<span style="font-size:11px;color:#222;margin:0;padding:0;line-height:1.2;font-family:'Gotham Book',Georgia,serif;">${position}</span>`);
     if (camp.name) textContent.push(`<span style="font-size:11px;color:#222;margin:0;padding:0;line-height:1.2;font-family:'Gotham Book',Georgia,serif;">${camp.name}</span>`);
-    if (region) {
-        const regionText = region === 'National' ? 'United States of America' : region;
-        textContent.push(`<span style="font-size:11px;color:#222;margin:0;padding:0;line-height:1.2;font-family:'Gotham Book',Georgia,serif;">Jubilee Monuments Corp.${separator}${regionText}</span>`);
-    }
+    const regionText = region === 'National' ? 'United States of America' : region;
+    const organization = ['Jubilee Monuments Corp.', regionText].filter(Boolean).join(separator);
+    textContent.push(`<span style="font-size:11px;color:#222;margin:0;padding:0;line-height:1.2;font-family:'Gotham Book',Georgia,serif;">${organization}</span>`);
 
     // Contact line
     const contactParts = [];
@@ -197,7 +196,7 @@ function updateSignature() {
 // HTML, is what pastes reliably into Gmail, Outlook, and Apple Mail.
 function copySignaturePreview() {
     if (!isComplete()) {
-        showStatus('Complete all required fields first', true);
+        showStatus('Please fix the highlighted field first', true);
         byId('signatureForm').reportValidity(); // points to the first field to fix
         return;
     }

@@ -6,7 +6,7 @@ A professional email signature generator for JMC (Jubilee Monuments Corp.) and i
 
 - **Camp Selection**: Adds the selected camp's name to the signature. All camps currently share the JMC logo
 - **Links**: Icons link to JMC's LinkedIn and to the selected camp's Instagram and jmcusa.org page. With no camp selected, they link to JMC's Instagram and jmcusa.org
-- **Required Fields**: Name, position, region, email, and a 10-digit phone number must be filled in before a signature can be copied. Camp is optional
+- **Required Fields**: Name, position, and email must be filled in before a signature can be copied. Camp, region, and phone number are optional, but a phone number must have 10 digits if entered
 - **Real-time Preview**: See your signature as you type
 - **Email Client Compatibility**: Generates HTML signatures compatible with Gmail, Outlook, Apple Mail, and other email clients
 - **Copy to Clipboard**: One-click copying of the generated signature
@@ -40,9 +40,9 @@ A professional email signature generator for JMC (Jubilee Monuments Corp.) and i
    - Enter your full name
    - Add your position/role
    - Select your camp, if applicable
-   - Choose your region/jurisdiction
+   - Choose your region/jurisdiction, if applicable
    - Enter your JMC email address
-   - Add your phone number
+   - Add your phone number, if you want it shown
 3. **Preview Your Signature**: The signature preview updates automatically as you type
 4. **Copy Your Signature**: Click "Copy Signature" to copy the HTML signature to your clipboard
 5. **Apply to Email Client**:
