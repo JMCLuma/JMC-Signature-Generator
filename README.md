@@ -35,7 +35,7 @@ A professional email signature generator for JMC (Jubilee Monuments Corp.) and i
 
 ## How to Use
 
-1. **Open the Application**: Open the generator from its website. Signatures copied from a downloaded `index.html` will have broken images for recipients
+1. **Open the Application**: Open https://jmcluma.github.io/JMC-Signature-Generator/. Signatures copied from a downloaded `index.html` will have broken images for recipients
 2. **Fill Out the Form**:
    - Enter your full name
    - Add your position/role
@@ -58,8 +58,6 @@ JMC-Signature-Generator/
 ├── styles.css          # CSS styling
 ├── script.js           # JavaScript functionality and camp list
 ├── JMC Assets/         # Logo and icons used in signatures
-├── reference.html      # Older Ismaili Council generator, kept for reference
-├── config.json         # Settings used only by reference.html
 └── README.md           # This file
 ```
 
