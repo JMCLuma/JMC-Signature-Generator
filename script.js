@@ -13,36 +13,68 @@ const icons = {
 };
 
 // Keys must match the option values of the Camp dropdown in index.html.
+// Confluence and Phoenix have no page on jmcusa.org yet, so they use the default website.
 const campData = {
-    'Mosaic': {
-        name: 'Camp Mosaic',
-        instagram: 'https://www.instagram.com/camp.mosaic/',
-        website: 'https://jmcusa.org/camps/mosaic'
-    },
-    'Embark': {
-        name: 'Camp Embark',
-        instagram: 'https://www.instagram.com/embark.jmc/',
-        website: 'https://jmcusa.org/camps/embark'
+    'Al-Ilm': {
+        name: 'Al-Ilm Retreat',
+        instagram: 'https://www.instagram.com/alilmretreat/',
+        website: 'https://jmcusa.org/camps/al-ilm'
     },
     'Al-Ummah': {
         name: 'Camp Al-Ummah',
         instagram: 'https://www.instagram.com/campalummah/',
         website: 'https://jmcusa.org/camps/al-ummah'
     },
-    'Roots': {
-        name: 'Camp Roots',
-        instagram: 'https://www.instagram.com/camp_roots2026/',
-        website: 'https://jmcusa.org/camps/roots'
+    'Confluence': {
+        name: 'Camp Confluence'
+    },
+    'Embark': {
+        name: 'Camp Embark',
+        instagram: 'https://www.instagram.com/embark.jmc/',
+        website: 'https://jmcusa.org/camps/embark'
     },
     'Khidma': {
         name: 'Camp Khidma',
         instagram: 'https://www.instagram.com/campkhidma/',
         website: 'https://jmcusa.org/camps/khidma'
     },
+    'Mosaic': {
+        name: 'Camp Mosaic',
+        instagram: 'https://www.instagram.com/camp.mosaic/',
+        website: 'https://jmcusa.org/camps/mosaic'
+    },
     'Olympia': {
         name: 'Camp Olympia',
         instagram: 'https://www.instagram.com/campolympiausa/',
         website: 'https://jmcusa.org/camps/olympia'
+    },
+    'Phoenix': {
+        name: 'Camp Phoenix',
+        instagram: 'https://www.instagram.com/campphoenix.jmc/'
+    },
+    'Roots': {
+        name: 'Camp Roots',
+        instagram: 'https://www.instagram.com/camp_roots2026/',
+        website: 'https://jmcusa.org/camps/roots'
+    },
+    'CPOI': {
+        name: 'College Program on Islam',
+        instagram: 'https://www.instagram.com/collegeprogramonislam/',
+        website: 'https://jmcusa.org/camps/cpoi'
+    },
+    'College Retreat': {
+        name: 'College Retreat',
+        instagram: 'https://www.instagram.com/ysbcollegeretreat/',
+        website: 'https://isnretreat.org/'
+    },
+    'Global Encounters': {
+        name: 'Global Encounters',
+        website: 'https://the.ismaili/us/en/globalencounters'
+    },
+    'Changemakers': {
+        name: 'Young Ismaili Civic Changemakers',
+        instagram: 'https://www.instagram.com/ismaili_changemakers/',
+        website: 'https://jmcusa.org/camps/changemakers'
     }
 };
 

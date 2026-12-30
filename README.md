@@ -1,6 +1,6 @@
 # JMC Signature Generator
 
-A professional email signature generator for JMC (Jubilee Monuments Corp.) and its various camps including Mosaic, Embark, Al-Ummah, Roots, Khidma, and Olympia.
+A professional email signature generator for JMC (Jubilee Monuments Corp.) and its camps and programs.
 
 ## Features
 
@@ -15,12 +15,21 @@ A professional email signature generator for JMC (Jubilee Monuments Corp.) and i
 
 ## Supported Camps
 
-- **Mosaic** - Youth engagement program
-- **Embark** - Leadership development program
-- **Al-Ummah** - Community service program
-- **Roots** - Religious education program (formerly Vibe)
-- **Khidma** - Service and volunteer program
-- **Olympia** - Sports and recreation program
+| Camp or program | Instagram | Website |
+|---|---|---|
+| Al-Ilm Retreat | @alilmretreat | https://jmcusa.org/camps/al-ilm |
+| Camp Al-Ummah | @campalummah | https://jmcusa.org/camps/al-ummah |
+| Camp Confluence | JMC account | https://jmcusa.org |
+| Camp Embark | @embark.jmc | https://jmcusa.org/camps/embark |
+| Camp Khidma | @campkhidma | https://jmcusa.org/camps/khidma |
+| Camp Mosaic | @camp.mosaic | https://jmcusa.org/camps/mosaic |
+| Camp Olympia | @campolympiausa | https://jmcusa.org/camps/olympia |
+| Camp Phoenix | @campphoenix.jmc | https://jmcusa.org |
+| Camp Roots | @camp_roots2026 | https://jmcusa.org/camps/roots |
+| College Program on Islam | @collegeprogramonislam | https://jmcusa.org/camps/cpoi |
+| College Retreat | @ysbcollegeretreat | https://isnretreat.org/ |
+| Global Encounters | JMC account | https://the.ismaili/us/en/globalencounters |
+| Young Ismaili Civic Changemakers | @ismaili_changemakers | https://jmcusa.org/camps/changemakers |
 
 ## Supported Regions
 
