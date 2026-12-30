@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Gotham Book', 'Inter', sans-serif;
+    background: #019a64;
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.form-section, .preview-section {
+    padding: 40px;
+}
+
+.form-section {
+    background: #f8fafc;
+}
+
+.preview-section {
+    background: white;
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #1a202c;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #4a5568;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #019a64;
+    box-shadow: 0 0 0 3px rgba(1, 154, 100, 0.1);
+}
+
+.btn-secondary {
+    background: #f7fafc;
+    color: #4a5568;
+    border: 2px solid #e2e8f0;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.btn-secondary:hover {
+    background: #edf2f7;
+    border-color: #cbd5e0;
+}
+
+.signature-preview {
+    background: white;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 30px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signature-placeholder {
+    text-align: center;
+    color: #a0aec0;
+}
+
+.signature-placeholder p {
+    font-size: 1.1rem;
+}
+
+.signature-actions {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Email client instructions styling */
+.email-client-instructions {
+    font-size: 14px;
+    background: #f5f6ff;
+    border-radius: 5px;
+    padding: 7px 10px;
+    margin-top: 7px;
+    margin-bottom: 6px;
+    border: 1px solid #e4e8f7;
+    color: #333;
+}
+
+.outlook-notice {
+    font-size: 12px;
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    padding: 8px;
+    margin-top: 8px;
+    border-radius: 5px;
+    color: #856404;
+}
+
+.advanced-html-label {
+    font-size: 12px;
+    color: #555;
+    margin-top: 14px;
+    margin-bottom: 2px;
+    font-weight: bold;
+}
+
+#signature-html {
+    font-family: monospace;
+    font-size: 11px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    resize: vertical;
+}
+
+#copy-result {
+    font-size: 14px;
+    font-weight: bold;
+    margin-left: 9px;
+    color: #288504;
+}
+
+#copy-result.error {
+    color: #b42318;
+}
+
+/* An unfinished signature cannot be selected and copied by hand */
+.signature-preview.incomplete {
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .form-section, .preview-section {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+}

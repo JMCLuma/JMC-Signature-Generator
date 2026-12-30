@@ -1,0 +1,27 @@
+{
+  "socialMedia": {
+    "linkedin": {
+      "url": "https://www.linkedin.com/company/jubileemonumentscorp",
+      "icon": "JMC Assets/Linkedin and Web Icon/LinkedIn Icon1.png",
+      "alt": "LinkedIn"
+    },
+    "website": {
+      "url": "https://www.jubileemonuments.org",
+      "icon": "JMC Assets/Linkedin and Web Icon/Web Icon1.png",
+      "alt": "Website"
+    }
+  },
+  "logos": {
+    "default": "https://effortless-arithmetic-48c93c.netlify.app/ichigh.png",
+    "special": "https://effortless-arithmetic-48c93c.netlify.app/ti.png"
+  },
+  "specialBoards": [
+    "Conciliation & Arbitration Board",
+    "Grants & Review Board", 
+    "Ismaili Tariqah & Religious Education Board"
+  ],
+  "appInfo": {
+    "title": "Ismaili Council Signature Generator",
+    "version": "1.0"
+  }
+}

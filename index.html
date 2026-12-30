@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JMC Signature Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css?v=13">
+    <script src="script.js?v=13" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JMC Signature Generator</h1>
+            <p>Create professional email signatures for JMC and its camps</p>
+        </header>
+
+        <div class="main-content">
+            <div class="form-section">
+                <h2>Signature Details</h2>
+                
+                <!-- Email Client Selection -->
+                <div class="form-group">
+                    <label for="emailclient"><b>Step 1: Choose your email client</b></label>
+                    <select id="emailclient">
+                        <option value="Gmail">Gmail</option>
+                        <option value="Outlook">Outlook</option>
+                        <option value="Apple Mail">Apple Mail</option>
+                        <option value="Other">Other Email Clients</option>
+                    </select>
+                </div>
+                
+                <div id="instructions" class="email-client-instructions"></div>
+                <div id="outlook-notice" class="outlook-notice" style="display: none;">
+                    <b>Outlook Users:</b> This signature has been optimized to reduce extra spacing in Outlook. If you still see spacing issues, try pasting as "Keep Source Formatting" or use the raw HTML code below.
+                </div>
+
+                <form id="signatureForm">
+                    <div class="form-group">
+                        <label for="name"><b>Step 2: Enter your personal information</b></label>
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="position">Position *</label>
+                        <input type="text" id="position" name="position" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="institution"><b>Step 3: Select your Camp and Region</b></label>
+                        <label for="institution">Camp (optional)</label>
+                        <select id="institution" name="institution">
+                            <option value="">Select Camp</option>
+                            <option value="Mosaic">Camp Mosaic</option>
+                            <option value="Embark">Camp Embark</option>
+                            <option value="Al-Ummah">Camp Al-Ummah</option>
+                            <option value="Roots">Camp Roots</option>
+                            <option value="Khidma">Camp Khidma</option>
+                            <option value="Olympia">Camp Olympia</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="region">Region/Jurisdiction *</label>
+                        <select id="region" name="region" required>
+                            <option value="">Select Region/Jurisdiction</option>
+                            <option value="National">United States of America</option>
+                            <option value="Northeastern USA">Northeastern USA</option>
+                            <option value="Southeastern USA">Southeastern USA</option>
+                            <option value="Southwestern USA">Southwestern USA</option>
+                            <option value="Western USA">Western USA</option>
+                            <option value="Florida">Florida</option>
+                            <option value="Central USA">Central USA</option>
+                            <option value="Midwestern USA">Midwestern USA</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email"><b>Step 4: Enter your contact details</b></label>
+                        <label for="email">JMC Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" pattern="\(\d{3}\) \d{3}-\d{4}" title="Enter a 10-digit phone number" required>
+                    </div>
+                </form>
+            </div>
+
+            <div class="preview-section">
+                <div id="local-file-notice" class="outlook-notice" hidden>
+                    <b>Open this page from <a href="https://lilcharmandr.github.io/JMC-Signature-Generator/">its website</a> before copying.</b> You are viewing a copy saved on your computer, so the logo and icons will not appear for people you email.
+                </div>
+                <h2><b>Step 5: Preview and copy your signature</b></h2>
+                <div class="signature-preview" id="signaturePreview">
+                    <div class="signature-placeholder">
+                        <p>Fill out the form to see your signature preview</p>
+                    </div>
+                </div>
+                <div class="signature-actions" id="signatureActions" style="display: none;">
+                    <button class="btn-secondary" id="copySignature">
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="5" width="10" height="10" rx="1"/><path d="M11 2V1H1v10h1"/></svg> Copy Signature
+                    </button>
+                    <span id="copy-result" role="status"></span>
+                </div>
+                
+                <div class="advanced-html-label">Advanced use only: Raw HTML code to copy for email clients asking for HTML signature input.</div>
+                <textarea id="signature-html" style="width: 100%; height: 90px; margin-top:3px;" placeholder="Complete all required fields to get the HTML code." readonly></textarea>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
