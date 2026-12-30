@@ -6,7 +6,7 @@ A professional email signature generator for JMC (Jubilee Monuments Corp.) and i
 
 - **Camp Selection**: Adds the selected camp's name to the signature. All camps currently share the JMC logo
 - **Links**: Icons link to JMC's LinkedIn and to the selected camp's Instagram and jmcusa.org page. With no camp selected, they link to JMC's Instagram and jmcusa.org
-- **Required Fields**: Name, position, and email must be filled in before a signature can be copied. Camp, region, and phone number are optional, but a phone number must have 10 digits if entered
+- **Required Fields**: Name, position, and email must be filled in, and the email confirmed, before a signature can be copied. Camp, region, and phone number are optional, but a phone number must have 10 digits if entered
 - **Real-time Preview**: See your signature as you type
 - **Email Client Compatibility**: Generates HTML signatures compatible with Gmail, Outlook, Apple Mail, and other email clients
 - **Copy to Clipboard**: One-click copying of the generated signature
@@ -41,7 +41,7 @@ A professional email signature generator for JMC (Jubilee Monuments Corp.) and i
    - Add your position/role
    - Select your camp, if applicable
    - Choose your region/jurisdiction, if applicable
-   - Enter your JMC email address
+   - Check the email filled in from your name, edit it if needed, and tick the box to confirm it
    - Add your phone number, if you want it shown
 3. **Preview Your Signature**: The signature preview updates automatically as you type
 4. **Copy Your Signature**: Click "Copy Signature" to copy the HTML signature to your clipboard
@@ -91,7 +91,7 @@ In `script.js`, edit a camp's entry in `campData` to change its Instagram or web
 
 Do not rename the repository, or rename, move, or delete the images in `JMC Assets`. Signatures already in use load them from these addresses, so sent emails would show broken images.
 
-Logos display at 95px wide and icons at 16px. About 285px and 64px is enough to look sharp.
+Logos display at 95px wide and icons at 16px. The logo file is the 240px stacked version from the JMC Logo folder in Google Drive, and the icons are 64px.
 
 ### Publishing Changes
 
@@ -115,6 +115,7 @@ After editing `script.js` or `styles.css`, increase the `?v=` number for that fi
 ## Notes
 
 - Phone numbers are automatically formatted as (XXX) XXX-XXXX. A leading +1 is removed
+- Emails always use @jubileemonuments.org and are suggested as firstname.lastname. Changing the name or email clears the confirmation box
 - Email addresses are automatically converted to clickable mailto links
 - The signature preview shows a visual representation, while the copied signature contains the actual HTML for email clients
 

@@ -90,6 +90,43 @@ input:focus, select:focus {
     box-shadow: 0 0 0 3px rgba(1, 154, 100, 0.1);
 }
 
+.email-field {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.email-field input {
+    flex: 1;
+    min-width: 0;
+}
+
+.email-field span {
+    color: #4a5568;
+    white-space: nowrap;
+}
+
+.field-hint {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-top: 6px;
+}
+
+.confirm-field {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 10px 0 0;
+}
+
+.confirm-field input {
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    flex-shrink: 0;
+    accent-color: #019a64;
+}
+
 .btn-secondary {
     background: #f7fafc;
     color: #4a5568;
@@ -191,12 +228,28 @@ input:focus, select:focus {
 
 @media (max-width: 768px) {
     .main-content {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 20px;
     }
 
     .form-section, .preview-section {
         padding: 20px;
+    }
+
+    .signature-preview {
+        padding: 20px 12px;
+        justify-content: safe center;
+        overflow-x: auto;
+    }
+
+    .email-field {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+    }
+
+    .email-field input {
+        flex: none;
     }
 
     header h1 {

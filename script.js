@@ -96,10 +96,47 @@ function showStatus(message, isError) {
     statusTimer = setTimeout(() => { status.textContent = ''; }, isError ? 5000 : 1600);
 }
 
+// JMC addresses follow firstname.lastname. Middle names, titles, suffixes, accents,
+// and apostrophes are left out; hyphens are kept.
+function suggestEmail(fullName) {
+    const ignored = ['mr', 'mrs', 'ms', 'dr', 'jr', 'sr', 'ii', 'iii', 'iv'];
+    const words = fullName
+        .normalize('NFD')
+        .toLowerCase()
+        .split(/[\s,]+/)
+        .map(word => word.replace(/[^a-z0-9-]/g, ''))
+        .filter(word => word && !ignored.includes(word));
+    return words.length > 1 ? `${words[0]}.${words[words.length - 1]}` : words.join('');
+}
+
+function fullEmail() {
+    const username = byId('email').value.trim();
+    return username && username + byId('emailDomain').textContent;
+}
+
+// Follow the name until someone types a different address of their own.
+let suggestedEmail = '';
+function fillEmail() {
+    const input = byId('email');
+    const untouched = input.value === '' || input.value === suggestedEmail;
+    suggestedEmail = suggestEmail(byId('name').value);
+    if (untouched && input.value !== suggestedEmail) {
+        input.value = suggestedEmail;
+        byId('emailConfirmed').checked = false;
+    }
+}
+
+// The domain is fixed, so keep only the part before the @ if a full address is pasted.
+function cleanEmail() {
+    const input = byId('email');
+    if (input.value.includes('@')) input.value = input.value.trim().split('@')[0];
+    byId('emailConfirmed').checked = false;
+}
+
 // Update signature preview
 function updateSignature() {
     const [name, position, institution, region, email, phone] =
-        formFields.map(id => escapeHtml(byId(id).value.trim()));
+        formFields.map(id => escapeHtml(id === 'email' ? fullEmail() : byId(id).value.trim()));
 
     const preview = byId('signaturePreview');
     const actions = byId('signatureActions');
@@ -188,6 +225,7 @@ function updateSignature() {
     // The preview is always live, but the signature can only be copied once complete.
     const complete = isComplete();
     preview.classList.toggle('incomplete', !complete);
+    if (complete && byId('copy-result').classList.contains('error')) showStatus('', false);
     byId('signature-html').value = complete ? signatureHTML : '';
     actions.style.display = 'block';
 }
@@ -230,8 +268,11 @@ function updateInstructions() {
 }
 
 // This file loads with `defer`, so the page is ready by the time it runs.
-// The phone number is formatted before the signature is built from it.
+// Phone and email are filled in first, then the signature is built from them.
 byId('phone').addEventListener('input', event => maskPhone(event.target));
+byId('name').addEventListener('input', fillEmail);
+byId('email').addEventListener('input', cleanEmail);
+byId('emailConfirmed').addEventListener('change', updateSignature);
 formFields.forEach(id => byId(id).addEventListener('input', updateSignature));
 byId('copySignature').addEventListener('click', copySignaturePreview);
 // Pressing Enter in a field should not reload the page and clear the form.
@@ -247,6 +288,7 @@ function refresh() {
     updateInstructions();
 }
 
+suggestedEmail = suggestEmail(byId('name').value);
 refresh();
 // Run again for form values the browser restores on reload or Back.
 window.addEventListener('pageshow', refresh);

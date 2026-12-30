@@ -7,8 +7,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="styles.css?v=13">
-    <script src="script.js?v=14" defer></script>
+    <link rel="stylesheet" href="styles.css?v=14">
+    <script src="script.js?v=15" defer></script>
 </head>
 <body>
     <div class="container">
@@ -81,7 +81,15 @@
                     <div class="form-group">
                         <label for="email"><b>Step 4: Enter your contact details</b></label>
                         <label for="email">JMC Email *</label>
-                        <input type="email" id="email" name="email" required>
+                        <div class="email-field">
+                            <input type="text" id="email" name="email" placeholder="first.last" pattern="[A-Za-z0-9._+\-]+" title="Enter only the part before the @ sign" aria-describedby="emailDomain" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+                            <span id="emailDomain">@jubileemonuments.org</span>
+                        </div>
+                        <p class="field-hint">Filled in from your name. Edit it if your address is different.</p>
+                        <label class="confirm-field" for="emailConfirmed">
+                            <input type="checkbox" id="emailConfirmed" name="emailConfirmed" required>
+                            <span>I checked that this is my correct JMC email *</span>
+                        </label>
                     </div>
 
                     <div class="form-group">
