@@ -160,8 +160,7 @@ function updateSignature() {
     if (name) textContent.push(`<span style="font-size:13px;font-weight:bold;color:#222;margin:0;padding:0;line-height:1.2;font-family:'Gotham Book',Georgia,serif;">${name}</span>`);
     if (position) textContent.push(`<span style="font-size:11px;color:#222;margin:0;padding:0;line-height:1.2;font-family:'Gotham Book',Georgia,serif;">${position}</span>`);
     if (camp.name) textContent.push(`<span style="font-size:11px;color:#222;margin:0;padding:0;line-height:1.2;font-family:'Gotham Book',Georgia,serif;">${camp.name}</span>`);
-    const regionText = region === 'National' ? 'United States of America' : region;
-    const organization = ['Jubilee Monuments Corp.', regionText].filter(Boolean).join(separator);
+    const organization = ['Jubilee Monuments Corp.', region].filter(Boolean).join(separator);
     textContent.push(`<span style="font-size:11px;color:#222;margin:0;padding:0;line-height:1.2;font-family:'Gotham Book',Georgia,serif;">${organization}</span>`);
 
     // Contact line

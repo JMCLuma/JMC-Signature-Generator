@@ -22,9 +22,9 @@ A professional email signature generator for JMC (Jubilee Monuments Corp.) and i
 - **Khidma** - Service and volunteer program
 - **Olympia** - Sports and recreation program
 
-## Supported Regions/Jurisdictions
+## Supported Regions
 
-- United States of America
+- National
 - Northeastern USA
 - Southeastern USA
 - Southwestern USA
@@ -40,7 +40,7 @@ A professional email signature generator for JMC (Jubilee Monuments Corp.) and i
    - Enter your full name
    - Add your position/role
    - Select your camp, if applicable
-   - Choose your region/jurisdiction, if applicable
+   - Choose your region, if applicable
    - Check the email filled in from your name, edit it if needed, and tick the box to confirm it
    - Add your phone number, if you want it shown
 3. **Preview Your Signature**: The signature preview updates automatically as you type
